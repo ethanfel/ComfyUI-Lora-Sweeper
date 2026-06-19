@@ -1,0 +1,13 @@
+[project]
+name = "comfyui-lora-sweeper"
+description = "Sweep a folder of LoRA training epochs: pick a step range + stride and sample one image per epoch from a single queue."
+version = "1.0.0"
+license = { text = "MIT" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/ethanfel/ComfyUI-Lora-Sweeper"
+
+[tool.comfy]
+PublisherId = "ethanfel"
+DisplayName = "ComfyUI-Lora-Sweeper"
